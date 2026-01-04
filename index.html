@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'Artigiano | Calor & Sabor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --soft-black: #111111;
+        --dark-gray: #1A1A1A;
+        --soft-white: #F5F5F5;
+        --charcoal: #222222;
+        --tomato-red: #E63946;
+        --oven-orange: #F77F00;
+        --light-gray: #DDDDDD;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--soft-black);
+        color: var(--soft-white);
+        overflow-x: hidden;
+      }
+      h1, h2, h3, h4, .font-title {
+        font-family: 'Poppins', sans-serif;
+      }
+      .bg-soft-black { background-color: var(--soft-black); }
+      .bg-dark-gray { background-color: var(--dark-gray); }
+      .bg-soft-white { background-color: var(--soft-white); }
+      .bg-tomato-red { background-color: var(--tomato-red); }
+      .bg-oven-orange { background-color: var(--oven-orange); }
+      .text-tomato-red { color: var(--tomato-red); }
+      .text-oven-orange { color: var(--oven-orange); }
+      .text-charcoal { color: var(--charcoal); }
+      .border-light-gray { border-color: var(--light-gray); }
+      
+      .product-card {
+        background: var(--soft-white);
+        border: 1px solid var(--light-gray);
+        border-radius: 16px;
+        transition: all 0.3s ease;
+      }
+      .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(230, 57, 70, 0.15);
+      }
+
+      .btn-primary {
+        background-color: var(--tomato-red);
+        color: white;
+        height: 48px;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .btn-primary:hover {
+        background-color: var(--oven-orange);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(247, 127, 0, 0.3);
+      }
+
+      .btn-secondary {
+        border: 2px solid var(--tomato-red);
+        color: var(--tomato-red);
+        height: 48px;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+      .btn-secondary:hover {
+        background-color: rgba(230, 57, 70, 0.05);
+      }
+
+      .fixed-nav {
+        background: rgba(17, 17, 17, 0.95);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--soft-black);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--dark-gray);
+        border-radius: 10px;
+        border: 2px solid var(--soft-black);
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--tomato-red);
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

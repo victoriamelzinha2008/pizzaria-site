@@ -1,0 +1,7 @@
+{
+  "name": "Portifólio Pizzaria - Artesanal & Premium",
+  "description": "Uma experiência digital completa para pizzarias artesanais, focada em cardápio interativo e conversão via WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
